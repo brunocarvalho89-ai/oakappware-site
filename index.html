@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>OakAppWare — Aplicativos para saúde e educação</title>
-<meta name="description" content="Aplicativos para saúde, educação e o dia a dia: Tabs Pro (afinador e cifras) e DICOM Pro (DICOM para ensino, estudo e referência)." />
+<meta name="description" content="Aplicativos para saúde, educação e o dia a dia: DICOM Pro (exames DICOM para ensino, estudo e referência) e Tabs Pro (afinador e cifras)." />
 <link rel="canonical" href="https://oakappware.com/" />
 <meta name="theme-color" content="#0B0F0C" />
 <meta name="color-scheme" content="dark" />
@@ -77,9 +77,9 @@
   <section class="abertura" aria-labelledby="abertura-titulo">
     <div class="wrap abertura-grade">
       <div>
-        <a class="novidade" href="tabspro.html">
-          <span class="novidade-tag">Novo</span>
-          <span>Tabs Pro <span class="opc">já está </span>no Google&nbsp;Play e na App&nbsp;Store</span>
+        <a class="novidade tema-dicompro" href="dicompro.html#baixar-titulo">
+          <span class="novidade-tag">Destaque</span>
+          <span>DICOM&nbsp;Pro: tomografia no celular<span class="opc"> e no tablet</span></span>
           <span class="novidade-cta">Baixar<svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></span>
         </a>
         <h1 id="abertura-titulo">Aplicativos para saúde, educação e <em>o&nbsp;dia&nbsp;a&nbsp;dia</em>.</h1>
@@ -137,13 +137,13 @@
       </div>
 
       <nav class="seletor" aria-label="Escolha o app" style="--n:3">
-        <a class="seletor-item tema-tabspro is-ativa" href="#janela-tabspro" data-ir>
-          <span class="tile" aria-hidden="true"><svg><use href="#icone-tabspro"/></svg></span>
-          <span class="seletor-txt"><span class="seletor-nome">Tabs Pro</span><span class="seletor-estado"><span class="ponto ponto--novo" aria-hidden="true"></span><span class="t">Novo · Google&nbsp;Play e App&nbsp;Store</span></span></span>
-        </a>
-        <a class="seletor-item tema-dicompro" href="#janela-dicompro" data-ir>
+        <a class="seletor-item tema-dicompro is-ativa" href="#janela-dicompro" data-ir>
           <span class="tile" aria-hidden="true"><svg><use href="#icone-dicompro"/></svg></span>
           <span class="seletor-txt"><span class="seletor-nome">DICOM Pro</span><span class="seletor-estado"><span class="ponto" aria-hidden="true"></span><span class="t">Google&nbsp;Play e App&nbsp;Store</span></span></span>
+        </a>
+        <a class="seletor-item tema-tabspro" href="#janela-tabspro" data-ir>
+          <span class="tile" aria-hidden="true"><svg><use href="#icone-tabspro"/></svg></span>
+          <span class="seletor-txt"><span class="seletor-nome">Tabs Pro</span><span class="seletor-estado"><span class="ponto" aria-hidden="true"></span><span class="t">Google&nbsp;Play e App&nbsp;Store</span></span></span>
         </a>
         <a class="seletor-item tema-radiologia" href="#janela-radiologia" data-ir>
           <span class="tile" aria-hidden="true"><svg><use href="#icone-radiologia"/></svg></span>
@@ -155,10 +155,63 @@
 
     <div class="trilho" id="trilho-apps" role="region" aria-label="Janelas dos aplicativos" tabindex="0" data-trilho>
 
-      <article class="janela tema-tabspro is-ativa" id="janela-tabspro" aria-labelledby="nome-tabspro" data-nome="Tabs Pro">
+      <article class="janela tema-dicompro is-ativa" id="janela-dicompro" aria-labelledby="nome-dicompro" data-nome="DICOM Pro">
         <div class="janela-cabeca">
           <div class="chips">
-            <span class="chip chip--novo"><span>Novo · <span lang="en">New</span></span></span>
+            <span class="chip chip--novo"><span>Destaque · <span lang="en">Featured</span></span></span>
+            <span class="chip chip--loja"><span class="ponto" aria-hidden="true"></span>No Google&nbsp;Play e na App&nbsp;Store</span>
+          </div>
+          <h3 class="janela-nome" id="nome-dicompro">DICOM<span>&nbsp;Pro</span></h3>
+          <p class="janela-sub">Visualizador de exames DICOM&nbsp;· <span lang="en">DICOM exam viewer</span></p>
+          <p class="aviso"><strong>Para ensino, estudo e referência — não se destina a diagnóstico, laudo ou decisão clínica.</strong>
+            <span class="en" lang="en">For teaching, study and reference — not intended for diagnosis, reporting or clinical decision-making.</span></p>
+          <div class="janela-acoes">
+            <a class="btn-loja" href="https://play.google.com/store/apps/details?id=com.dicompro.app">
+              <svg class="play" aria-hidden="true"><use href="#i-play"/></svg>
+              <span><span class="pre">Baixar no</span><span class="loja">Google Play</span><span class="sr-only"> — DICOM Pro</span></span>
+            </a>
+            <a class="btn-loja" href="https://apps.apple.com/app/id6832764222">
+              <svg class="i" aria-hidden="true"><use href="#i-baixar"/></svg>
+              <span><span class="pre">Baixar na</span><span class="loja">App Store</span><span class="sr-only"> — DICOM Pro</span></span>
+            </a>
+          </div>
+        </div>
+        <figure class="janela-arte capturas">
+          <div class="capturas-palco">
+            <span class="hexfundo" aria-hidden="true"></span>
+            <span class="cap cap-1"><img src="assets/apps/dicompro/web/1-mpr-pt-400.webp" srcset="assets/apps/dicompro/web/1-mpr-pt-400.webp 400w, assets/apps/dicompro/web/1-mpr-pt-800.webp 800w" sizes="(min-width:981px) 196px, 112px" width="400" height="711" loading="lazy" decoding="async" alt="Tela principal do aplicativo: três janelas de reconstrução, rotuladas AXIAL, SAGITAL e CORONAL, com a barra de ferramentas à esquerda." /></span>
+            <span class="cap cap-2"><img src="assets/apps/dicompro/web/3-metais-pt-400.webp" srcset="assets/apps/dicompro/web/3-metais-pt-400.webp 400w, assets/apps/dicompro/web/3-metais-pt-800.webp 800w" sizes="(min-width:981px) 196px, 112px" width="400" height="711" loading="lazy" decoding="async" alt="As três janelas de reconstrução com a ferramenta de realce de regiões de alta densidade ligada." /></span>
+            <span class="tile tile-mini" aria-hidden="true"><svg><use href="#icone-dicompro"/></svg></span>
+            <p class="assinatura" aria-hidden="true">um app <b>OakAppWare</b></p>
+          </div>
+          <figcaption><strong>Telas reais do app · <span lang="en">Real app screens</span></strong>
+            Para ensino, estudo e referência — não se destina a diagnóstico, laudo ou decisão clínica.
+            <span class="en" lang="en">For teaching, study and reference — not intended for diagnosis, reporting or clinical decision-making.</span></figcaption>
+        </figure>
+        <div class="janela-corpo">
+          <p class="janela-frase">Tomografia e CBCT na palma da mão. <span class="en" lang="en">CT and CBCT in the palm of your hand.</span></p>
+          <p class="janela-desc">Visualizador de exames DICOM para estudo: três planos, 3D, panorâmica pelo arco, medições e anotações. Já vem com um exame de exemplo, e tudo é processado no próprio aparelho.</p>
+          <p class="janela-desc-en" lang="en">DICOM exam viewer for study: three planes, 3D, panoramic along the arch, measurements and annotations. It comes with a sample exam, and everything is processed on your device.</p>
+          <ul class="fatos">
+            <li>Processamento no aparelho</li>
+            <li>Sem conta</li>
+            <li>Sem anúncios</li>
+            <li>Português e inglês</li>
+            <li>Exame de exemplo incluído</li>
+          </ul>
+          <ul class="acoes-sec">
+            <li><a class="btn-sec" href="dicompro.html"><span class="pt">Conheça<span class="sr-only"> o DICOM Pro</span></span><span class="en" lang="en">Learn more</span></a></li>
+            <li><a class="btn-sec" href="suporte.html#dicompro"><span class="pt">Suporte<span class="sr-only"> do DICOM Pro</span></span><span class="en" lang="en">Support</span></a></li>
+            <li><a class="btn-sec" href="privacidade.html"><span class="pt">Privacidade<span class="sr-only"> do DICOM Pro</span></span><span class="en" lang="en">Privacy</span></a></li>
+            <li><a class="btn-sec" href="termos.html"><span class="pt">Termos<span class="sr-only"> do DICOM Pro</span></span><span class="en" lang="en">Terms</span></a></li>
+          </ul>
+        </div>
+        <span class="janela-veu" aria-hidden="true"><span class="tile"><svg><use href="#icone-dicompro"/></svg></span></span>
+      </article>
+
+      <article class="janela tema-tabspro" id="janela-tabspro" aria-labelledby="nome-tabspro" data-nome="Tabs Pro">
+        <div class="janela-cabeca">
+          <div class="chips">
             <span class="chip chip--loja"><span class="ponto" aria-hidden="true"></span>No Google&nbsp;Play e na App&nbsp;Store</span>
           </div>
           <h3 class="janela-nome" id="nome-tabspro">Tabs<span>&nbsp;Pro</span></h3>
@@ -200,56 +253,6 @@
           <p class="janela-rodape"><svg class="i" aria-hidden="true"><use href="#i-escudo"/></svg><span>Nenhum dado coletado · só pede o microfone. <span class="en" lang="en">No data collected · microphone only.</span></span></p>
         </div>
         <span class="janela-veu" aria-hidden="true"><span class="tile"><svg><use href="#icone-tabspro"/></svg></span></span>
-      </article>
-
-      <article class="janela tema-dicompro" id="janela-dicompro" aria-labelledby="nome-dicompro" data-nome="DICOM Pro">
-        <div class="janela-cabeca">
-          <div class="chips">
-            <span class="chip chip--loja"><span class="ponto" aria-hidden="true"></span>No Google&nbsp;Play e na App&nbsp;Store</span>
-          </div>
-          <h3 class="janela-nome" id="nome-dicompro">DICOM<span>&nbsp;Pro</span></h3>
-          <p class="janela-sub">Visualizador de exames DICOM&nbsp;· <span lang="en">DICOM exam viewer</span></p>
-          <p class="aviso"><strong>Para ensino, estudo e referência — não se destina a diagnóstico, laudo ou decisão clínica.</strong>
-            <span class="en" lang="en">For teaching, study and reference — not intended for diagnosis, reporting or clinical decision-making.</span></p>
-          <div class="janela-acoes">
-            <a class="btn-loja" href="https://play.google.com/store/apps/details?id=com.dicompro.app">
-              <svg class="play" aria-hidden="true"><use href="#i-play"/></svg>
-              <span><span class="pre">Baixar no</span><span class="loja">Google Play</span><span class="sr-only"> — DICOM Pro</span></span>
-            </a>
-            <a class="btn-loja" href="https://apps.apple.com/app/id6832764222">
-              <svg class="i" aria-hidden="true"><use href="#i-baixar"/></svg>
-              <span><span class="pre">Baixar na</span><span class="loja">App Store</span><span class="sr-only"> — DICOM Pro</span></span>
-            </a>
-          </div>
-        </div>
-        <figure class="janela-arte capturas">
-          <div class="capturas-palco">
-            <span class="hexfundo" aria-hidden="true"></span>
-            <span class="cap cap-1"><img src="assets/apps/dicompro/web/1-mpr-pt-400.webp" srcset="assets/apps/dicompro/web/1-mpr-pt-400.webp 400w, assets/apps/dicompro/web/1-mpr-pt-800.webp 800w" sizes="(min-width:981px) 196px, 112px" width="400" height="711" loading="lazy" decoding="async" alt="Tela principal do aplicativo: três janelas de reconstrução, rotuladas AXIAL, SAGITAL e CORONAL, com a barra de ferramentas à esquerda." /></span>
-            <span class="cap cap-2"><img src="assets/apps/dicompro/web/3-metais-pt-400.webp" srcset="assets/apps/dicompro/web/3-metais-pt-400.webp 400w, assets/apps/dicompro/web/3-metais-pt-800.webp 800w" sizes="(min-width:981px) 196px, 112px" width="400" height="711" loading="lazy" decoding="async" alt="As três janelas de reconstrução com a ferramenta de realce de regiões de alta densidade ligada." /></span>
-            <span class="tile tile-mini" aria-hidden="true"><svg><use href="#icone-dicompro"/></svg></span>
-            <p class="assinatura" aria-hidden="true">um app <b>OakAppWare</b></p>
-          </div>
-          <figcaption><strong>Telas reais do app · <span lang="en">Real app screens</span></strong>
-            Para ensino, estudo e referência — não se destina a diagnóstico, laudo ou decisão clínica.
-            <span class="en" lang="en">For teaching, study and reference — not intended for diagnosis, reporting or clinical decision-making.</span></figcaption>
-        </figure>
-        <div class="janela-corpo">
-          <p class="janela-desc">Visualizador de exames DICOM para estudo: reconstrução multiplanar em três planos, medições e filtros — processamento no próprio aparelho.</p>
-          <p class="janela-desc-en" lang="en">DICOM exam viewer for study — 3-plane MPR, measurements and filters, processed on your device.</p>
-          <ul class="fatos">
-            <li>Processamento no aparelho</li>
-            <li>Sem anúncios</li>
-            <li>Português e inglês</li>
-          </ul>
-          <ul class="acoes-sec">
-            <li><a class="btn-sec" href="dicompro.html"><span class="pt">Conheça<span class="sr-only"> o DICOM Pro</span></span><span class="en" lang="en">Learn more</span></a></li>
-            <li><a class="btn-sec" href="suporte.html#dicompro"><span class="pt">Suporte<span class="sr-only"> do DICOM Pro</span></span><span class="en" lang="en">Support</span></a></li>
-            <li><a class="btn-sec" href="privacidade.html"><span class="pt">Privacidade<span class="sr-only"> do DICOM Pro</span></span><span class="en" lang="en">Privacy</span></a></li>
-            <li><a class="btn-sec" href="termos.html"><span class="pt">Termos<span class="sr-only"> do DICOM Pro</span></span><span class="en" lang="en">Terms</span></a></li>
-          </ul>
-        </div>
-        <span class="janela-veu" aria-hidden="true"><span class="tile"><svg><use href="#icone-dicompro"/></svg></span></span>
       </article>
 
       <article class="janela tema-radiologia" id="janela-radiologia" aria-labelledby="nome-radiologia" data-nome="Radiologia odontológica">
@@ -340,8 +343,8 @@
         </div>
         <ul class="atalhos">
           <li><a class="atalho" href="suporte.html"><span>Central de suporte<small>Perguntas frequentes · <span lang="en">FAQ</span></small></span><svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></a></li>
-          <li><a class="atalho" href="/tabspro/suporte"><span>Suporte do Tabs Pro<small>Páginas em PT · EN · ES</small></span><svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></a></li>
           <li><a class="atalho tema-dicompro" href="suporte.html#dicompro"><span>Suporte do DICOM Pro<small>Perguntas frequentes · <span lang="en">FAQ</span></small><small class="aviso-curto">Para ensino, estudo e referência</small></span><svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></a></li>
+          <li><a class="atalho" href="/tabspro/suporte"><span>Suporte do Tabs Pro<small>Páginas em PT · EN · ES</small></span><svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></a></li>
           <li><a class="atalho" href="legal.html"><span>Documentos legais<small>Privacidade e termos de cada app</small></span><svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></a></li>
         </ul>
       </div>
@@ -365,8 +368,8 @@
       <nav aria-labelledby="rodape-apps">
         <h2 id="rodape-apps">Apps</h2>
         <ul>
-          <li><a href="tabspro.html">Tabs Pro</a></li>
           <li><a href="dicompro.html">DICOM Pro</a></li>
+          <li><a href="tabspro.html">Tabs Pro</a></li>
           <li><a href="radiologia-odontologica.html">Radiologia odontológica</a></li>
         </ul>
       </nav>
@@ -374,8 +377,8 @@
         <h2 id="rodape-ajuda">Ajuda</h2>
         <ul>
           <li><a href="suporte.html">Suporte</a></li>
-          <li><a href="/tabspro/suporte">Suporte do Tabs Pro</a></li>
           <li><a href="suporte.html#dicompro">Suporte do DICOM Pro</a></li>
+          <li><a href="/tabspro/suporte">Suporte do Tabs Pro</a></li>
           <li><a href="sobre.html">Sobre a empresa</a></li>
         </ul>
       </nav>

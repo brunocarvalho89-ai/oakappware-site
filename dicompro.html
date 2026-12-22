@@ -47,6 +47,10 @@
   <symbol id="i-aviso" viewBox="0 0 24 24"><path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v4.5M12 17.4h.01"/></symbol>
   <symbol id="i-planos" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M12 3.5v17M3.5 12h17"/></symbol>
   <symbol id="i-regua" viewBox="0 0 24 24"><path d="M3.5 15.5l12-12 5 5-12 12z"/><path d="M7.5 11.5l2 2M10.5 8.5l2 2M13.5 5.5l2 2"/></symbol>
+  <symbol id="i-cubo" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></symbol>
+  <symbol id="i-arco" viewBox="0 0 24 24"><path d="M3.5 19C3.5 10.5 6.5 5 12 5s8.5 5.5 8.5 14"/><path d="M13.6 12.6l6.6-7.2"/></symbol>
+  <symbol id="i-exemplo" viewBox="0 0 24 24"><path d="M12 3.5l8.5 4.5-8.5 4.5L3.5 8z"/><path d="M3.5 12l8.5 4.5 8.5-4.5M3.5 16l8.5 4.5 8.5-4.5"/></symbol>
+  <symbol id="i-estrela" viewBox="0 0 24 24"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></symbol>
   <symbol id="i-contraste" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></symbol>
   <symbol id="i-realce" viewBox="0 0 24 24"><path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9z"/><path d="M18.5 16.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></symbol>
   <symbol id="i-pasta" viewBox="0 0 24 24"><path d="M3.5 7A1.5 1.5 0 0 1 5 5.5h4.5l2 2.5H19A1.5 1.5 0 0 1 20.5 9.5v8.5a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18z"/></symbol>
@@ -121,8 +125,9 @@
             <li><svg class="i" aria-hidden="true"><use href="#i-proibido"/></svg>Sem anúncios</li>
             <li><svg class="i" aria-hidden="true"><use href="#i-escudo"/></svg>Sem rastreadores</li>
             <li><svg class="i" aria-hidden="true"><use href="#i-globo"/></svg>Português e inglês</li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-exemplo"/></svg>Exame de exemplo incluído</li>
           </ul>
-          <p class="lead-en app-fatos-en" lang="en">Processed on the device · No account · No ads · No trackers · Portuguese and English</p>
+          <p class="lead-en app-fatos-en" lang="en">Processed on the device · No account · No ads · No trackers · Portuguese and English · Sample exam included</p>
         </div>
         <div class="app-visual" aria-hidden="true">
           <span class="aneis"></span>
@@ -143,8 +148,8 @@
         </div>
       </div>
 
-      <ul class="bento">
-        <li class="bento-item bento-item--largo bento-item--destaque revelar">
+      <ul class="bento bento--pares">
+        <li class="bento-item bento-item--quatro bento-item--destaque revelar">
           <span class="bento-ico" aria-hidden="true"><svg class="i"><use href="#i-planos"/></svg></span>
           <h3>Reconstrução multiplanar <span class="en" lang="en">Multiplanar reconstruction</span></h3>
           <p>Axial, sagital e coronal lado a lado, com eixos móveis: as linhas de eixo coloridas ligam um plano ao outro, e as alças servem para mover, angular e ajustar a espessura.</p>
@@ -153,11 +158,23 @@
             <li class="chip">Axial</li><li class="chip">Sagital</li><li class="chip">Coronal</li>
           </ul>
         </li>
-        <li class="bento-item bento-item--largo revelar" style="--d:1">
+        <li class="bento-item revelar" style="--d:1">
+          <span class="bento-ico" aria-hidden="true"><svg class="i"><use href="#i-cubo"/></svg></span>
+          <h3>Reconstrução 3D <span class="en" lang="en">3D reconstruction</span></h3>
+          <p>Um toque liga o 3D na quarta janela. Um dedo gira, a pinça aproxima. Ajustes prontos para osso, dentes por limiar (CBCT), partes moles, vasos, pulmão e MIP 3D.</p>
+          <p class="en" lang="en">One tap turns the fourth window into 3D. One finger rotates, a pinch zooms. Presets for bone, teeth by threshold (CBCT), soft tissue, vessels, lung and 3D MIP.</p>
+        </li>
+        <li class="bento-item revelar">
+          <span class="bento-ico" aria-hidden="true"><svg class="i"><use href="#i-arco"/></svg></span>
+          <h3>Panorâmica pelo arco <span class="en" lang="en">Panoramic along the arch</span></h3>
+          <p>Desenhe o arco sobre os dentes na janela axial: o app monta a panorâmica e o corte transversal em qualquer ponto do arco. O corte transversal traz uma barra de 10 mm como referência.</p>
+          <p class="en" lang="en">Draw the arch over the teeth in the axial window: the app builds the panoramic view and a cross-section at any point along the arch. The cross-section shows a 10 mm reference bar.</p>
+        </li>
+        <li class="bento-item bento-item--quatro revelar" style="--d:1">
           <span class="bento-ico" aria-hidden="true"><svg class="i"><use href="#i-regua"/></svg></span>
-          <h3>Medições em milímetros <span class="en" lang="en">Measurements in millimeters</span></h3>
-          <p>Medições lineares em milímetros, feitas sobre a imagem.</p>
-          <p class="en" lang="en">Linear measurements in millimeters, taken on the image.</p>
+          <h3>Medições e anotações <span class="en" lang="en">Measurements and annotations</span></h3>
+          <p>Régua em milímetros, ângulo, ângulo de Cobb, bidirecional, regiões elíptica e retangular, sonda e seta com texto, feitos sobre a imagem. Ficam guardados no aparelho e voltam quando você reabre o exame.</p>
+          <p class="en" lang="en">Ruler in millimeters, angle, Cobb angle, bidirectional, elliptical and rectangular regions, probe and arrow with text, all drawn on the image. They’re saved on the device and reappear when you reopen the exam.</p>
           <p class="bento-sub"><svg class="i" aria-hidden="true"><use href="#i-doc"/></svg><span>As medidas em milímetros vêm da calibração do próprio exame — ver <a href="termos.html">Termos de Uso</a>, item 3. <span class="en" lang="en">Measurements in millimeters come from the exam’s own calibration — see Terms of Use, item 3.</span></span></p>
         </li>
         <li class="bento-item revelar">
@@ -173,18 +190,30 @@
           <p class="en" lang="en">Very high-density regions are painted green over the grayscale image, without changing the framing.</p>
         </li>
         <li class="bento-item revelar" style="--d:2">
+          <span class="bento-ico" aria-hidden="true"><svg class="i"><use href="#i-exemplo"/></svg></span>
+          <h3>Exame de exemplo incluído <span class="en" lang="en">Sample exam included</span></h3>
+          <p>Toque em “Abrir exame de exemplo” para conhecer o app sem ter arquivos: um exame anonimizado já vem no app.</p>
+          <p class="en" lang="en">Tap “Open sample exam” to try the app without any files: an anonymized exam comes with the app.</p>
+        </li>
+        <li class="bento-item revelar">
+          <span class="bento-ico" aria-hidden="true"><svg class="i"><use href="#i-estrela"/></svg></span>
+          <h3>Imagens-chave e modo apresentação <span class="en" lang="en">Key images and presentation mode</span></h3>
+          <p>Guarde as vistas importantes e apresente em tela limpa, sem identificação. A imagem exportada sai com as anotações, e o app não inclui dados do paciente.</p>
+          <p class="en" lang="en">Save the views that matter and present them on a clean screen, with no patient data. Exported images keep the annotations, and the app does not include patient data.</p>
+        </li>
+        <li class="bento-item revelar" style="--d:1">
           <span class="bento-ico" aria-hidden="true"><svg class="i"><use href="#i-pasta"/></svg></span>
           <h3>Exames salvos no aparelho <span class="en" lang="en">Exams saved on the device</span></h3>
           <p>Os exames ficam salvos no próprio aparelho, para reabrir em segundos.</p>
           <p class="en" lang="en">Exams stay saved on the device itself, ready to reopen in seconds.</p>
         </li>
-        <li class="bento-item revelar">
+        <li class="bento-item revelar" style="--d:2">
           <span class="bento-ico" aria-hidden="true"><svg class="i"><use href="#i-guia"/></svg></span>
           <h3>Guia ilustrado, em português e inglês <span class="en" lang="en">Illustrated guide, in Portuguese and English</span></h3>
           <p>Um guia rápido mostra como funciona, as janelas e os eixos, os gestos e as ferramentas.</p>
           <p class="en" lang="en">A quick guide covers how it works, windows and axes, gestures and tools.</p>
         </li>
-        <li class="bento-item bento-item--quatro bento-item--destaque revelar" id="privacidade" style="--d:1">
+        <li class="bento-item bento-item--total bento-item--destaque revelar" id="privacidade">
           <span class="bento-ico" aria-hidden="true"><svg class="i"><use href="#i-cadeado"/></svg></span>
           <h3>O app não envia dados para servidores da OakAppWare <span class="en" lang="en">The app does not send data to OakAppWare servers</span></h3>
           <ul class="chips selos" aria-label="Privacidade em resumo">
@@ -335,8 +364,8 @@
       <nav aria-labelledby="rodape-apps">
         <h2 id="rodape-apps">Apps</h2>
         <ul>
-          <li><a href="tabspro.html">Tabs Pro</a></li>
           <li><a href="dicompro.html">DICOM Pro</a></li>
+          <li><a href="tabspro.html">Tabs Pro</a></li>
           <li><a href="radiologia-odontologica.html">Radiologia odontológica</a></li>
         </ul>
       </nav>
@@ -344,8 +373,8 @@
         <h2 id="rodape-ajuda">Ajuda</h2>
         <ul>
           <li><a href="suporte.html">Suporte</a></li>
-          <li><a href="/tabspro/suporte">Suporte do Tabs Pro</a></li>
           <li><a href="suporte.html#dicompro">Suporte do DICOM Pro</a></li>
+          <li><a href="/tabspro/suporte">Suporte do Tabs Pro</a></li>
           <li><a href="sobre.html">Sobre a empresa</a></li>
         </ul>
       </nav>
